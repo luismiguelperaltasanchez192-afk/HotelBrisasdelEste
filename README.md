@@ -35,7 +35,7 @@ Aplicación de escritorio desarrollada en C# Windows Forms (`frmReservas`) para 
 * **Resultado acumulado:** `2` reservas e ingresos totales de **`RD$ 21,712.00`**.
 
 ## Capturas de Pantalla
-* ![Reserva 1 - Habitación 101](capturas/reserva_101.png)
-* ![Reserva 2 y acumulado](capturas/reserva_105_acumulado.png)
-* ![Validación con ErrorProvider y MessageBox](capturas/validacion_error.png)
-* ![Confirmación al salir](capturas/confirmacion_salir.png)
+* ![Reserva 1 - Habitación 101](capturas/captura1.png)
+* ![Reserva 2 y acumulado](capturas/captura2.png)
+* ![Validación con ErrorProvider y MessageBox](capturas/captura3.png)
+* ![Confirmación al salir](capturas/captura4.png)
